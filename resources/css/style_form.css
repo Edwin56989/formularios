@@ -1,0 +1,81 @@
+input:valid {
+    border: 2px solid green;
+}
+
+input:invalid {
+    border: 2px solid red;
+}
+
+input:focus {
+    outline: 3px solid #4da3ff;
+}
+
+
+.form-card {
+    max-width: 480px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: system-ui, "Segoe UI", Roboto, Arial;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(2, 6, 23, 0.06);
+}
+
+header h2 {
+    margin: 0 0 6px 0;
+    font-size: 18px
+}
+
+.lead {
+    margin: 0 0 12px;
+    color: #64748b;
+    font-size: 13px
+}
+
+.fila {
+    margin-bottom: 12px
+}
+
+.label-wrap {
+    display: block;
+    font-size: 13px;
+    color: #374151;
+    margin-bottom: 6px
+}
+
+.helper {
+    font-size: 12px;
+    color: #64748b;
+    margin-top: 6px
+}
+
+input {
+    padding: 10px 12px;
+    border-radius: 8px;
+    box-sizing: border-box;
+    width: 100%;
+    transition: box-shadow .12s, border-color .12s;
+    border: 1px solid #e6eef8;
+    background: #fff
+}
+
+.actions {
+    display: flex;
+    justify-content: flex-end
+}
+
+.btn-primary {
+    background: #2563eb;
+    color: #fff;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 8px 22px rgba(37, 99, 235, 0.12)
+}
+
+.error-text {
+    color: #ef4444;
+    font-size: 13px;
+    margin-top: 6px
+}

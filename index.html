@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro para Evento</title>
+    <link rel="stylesheet" href="resources/css/style_index.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Registro para Evento</h1>
+            <p>Complete el formulario para registrarse en nuestro evento</p>
+        </div>
+        
+        <div class="form-container">
+            <form id="registroForm" novalidate>
+                <!-- Campo Nombre -->
+                <div class="form-group">
+                    <label for="nombre" class="required">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre completo" required>
+                    <span class="error-message" id="nombreError"></span>
+                </div>
+
+                <!-- Campo Email -->
+                <div class="form-group">
+                    <label for="email" class="required">Email</label>
+                    <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+                    <span class="error-message" id="emailError"></span>
+                </div>
+
+                <!-- Campo Teléfono -->
+                <div class="form-group">
+                    <label for="telefono">Teléfono (10 dígitos)</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="1234567890" maxlength="10">
+                    <span class="error-message" id="telefonoError"></span>
+                </div>
+
+                <!-- Campo Fecha de Nacimiento -->
+                <div class="form-group">
+                    <label for="fechaNacimiento">Fecha de nacimiento</label>
+                    <input type="date" id="fechaNacimiento" name="fechaNacimiento">
+                </div>
+
+                <!-- Campo País -->
+                <div class="form-group">
+                    <label for="pais">País</label>
+                    <select id="pais" name="pais">
+                        <option value="">Selecciona un país</option>
+                        <!-- Las opciones se cargarán con JavaScript -->
+                    </select>
+                </div>
+
+                <!-- Campo Tipo de Entrada -->
+                <div class="form-group" id="tipoEntradaGroup">
+                    <label class="required">Tipo de entrada</label>
+                    <div class="radio-group">
+                        <label>
+                            <input type="radio" name="tipoEntrada" value="general" required>
+                            <span>General - $50</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="tipoEntrada" value="vip">
+                            <span>VIP - $100</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="tipoEntrada" value="premium">
+                            <span>Premium - $150</span>
+                        </label>
+                    </div>
+                    <span class="error-message" id="tipoEntradaError"></span>
+                </div>
+
+                <!-- Campo Talleres -->
+                <div class="form-group">
+                    <label>Talleres de interés (seleccione al menos uno)</label>
+                    <div class="checkbox-group">
+                        <label>
+                            <input type="checkbox" name="talleres" value="marketing">
+                            <span>Marketing Digital</span>
+                        </label>
+                        <label>
+                            <input type="checkbox" name="talleres" value="programacion">
+                            <span>Programación Web</span>
+                        </label>
+                        <label>
+                            <input type="checkbox" name="talleres" value="diseno">
+                            <span>Diseño UX/UI</span>
+                        </label>
+                        <label>
+                            <input type="checkbox" name="talleres" value="emprendimiento">
+                            <span>Emprendimiento</span>
+                        </label>
+                    </div>
+                    <span class="error-message" id="talleresError"></span>
+                </div>
+
+                <!-- Campo Archivo -->
+                <div class="form-group">
+                    <label for="identificacion" class="required">Identificación (PDF, JPG, JPEG o PNG, máximo 5MB)</label>
+                    <input type="file" id="identificacion" name="identificacion" accept=".pdf,.jpg,.jpeg,.png" required>
+                    <span class="file-info" id="fileInfo">No se ha seleccionado ningún archivo</span>
+                    <span class="error-message" id="identificacionError"></span>
+                </div>
+
+                <!-- Campo Comentarios -->
+                <div class="form-group">
+                    <label for="comentarios">Comentarios adicionales</label>
+                    <textarea id="comentarios" name="comentarios" rows="4" placeholder="Escriba cualquier comentario o pregunta adicional..." maxlength="500"></textarea>
+                    <div class="character-count"><span id="charCount">0</span>/500 caracteres</div>
+                </div>
+
+                <!-- Botón de Enviar -->
+                <button type="submit" class="submit-btn">Registrarse en el Evento</button>
+            </form>
+            
+            <div class="success-message" id="successMessage">
+                ¡Formulario enviado correctamente! Recibirá un correo de confirmación pronto.
+            </div>
+        </div>
+    </div>
+
+    <script src="resources/js/script_index.js"></script>
+</body>
+</html>

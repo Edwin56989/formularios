@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="resources/css/style_form.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ 
+<!--1. Enviar a un archivo CSS el codigo correspondiente style_form.css, agregar el Link -->
+<!--2. Enviar a un archivo js el codigo de JAva Script,agregar el Link -->
+<!--3. Verificar que siga funcionando correctamente-->
+
+    
+</head>
+<body>
+    <hr style="margin:28px 0;border:none;border-top:1px solid rgba(15,23,42,0.06)">
+
+    <section class="form-card" aria-labelledby="pwd-demo-title" style="padding:18px;">
+        <header>
+            <h2 id="pwd-demo-title" style="margin:0 0 6px 0;font-size:16px">Validación: contraseña</h2>
+            <p class="lead" style="margin:0 0 12px;color:#64748b;font-size:13px">Ejemplo que exige al menos un número en
+                la contraseña</p>
+        </header>
+
+        <form id="formulario" novalidate>
+            <div class="fila">
+                <label class="label-wrap" for="password">Contraseña</label>
+                <input id="password" type="password" placeholder="Contraseña" required
+                    aria-describedby="pwd-help pwd-error">
+                <div id="pwd-help" class="helper">Mínimo 8 caracteres y debe incluir al menos un número.</div>
+                <div id="error" class="error-text" aria-live="polite" style="margin-top:6px"></div>
+            </div>
+
+            <div class="fila actions">
+                <button type="submit" class="btn-primary">Enviar</button>
+            </div>
+        </form>
+    </section>
+    <script src="resources/js/script.js"> </script>
+</body>
+</html>
